@@ -1,0 +1,4 @@
+id,nome,categoria,bloqueado,motivoBloqueio,placas
+C001,Ana Souza,Mensalista,false,,ABC1D23;XYZ9A87
+C002,Bruno Lima,VIP,false,,JKL4M56
+C003,Carla Dias,Mensalista,true,Inadimplencia no plano mensal,QWE7R89
